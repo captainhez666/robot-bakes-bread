@@ -1,1 +1,32 @@
-{"format":"makefun-run/1","harness":"Muse","model":"Muse Spark"}
+{
+  "context": [],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": "unrecorded",
+    "model": "muse-spark-1.3",
+    "notes": "Loose upload beside handed-over session.json for the Robot Bakes Bread entry.",
+    "provider": "meta",
+    "reasoning_effort": "high"
+  },
+  "format": "makefun-run/1",
+  "gaps": [
+    {
+      "kind": "system-prompt",
+      "why": "Hosted Muse session; the exported session does not carry the harness system prompt."
+    }
+  ],
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "prompt": {
+    "origin": "handed-off",
+    "text": "Enter the free make.fun robot-baking-bread image bounty as @zhe-ho: write main.py drawing a friendly robot baker with pure Pillow, README with linked live badges, MIT LICENSE and .makefun/owner.json, then test determinism.",
+    "via": "parent agent brief to enter the robot image bounty"
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": null
+  }
+}
